@@ -9,6 +9,7 @@ heartRate=72+4*sin(2*pi*0.03*t)+randn(size(t));
 SpO2=97+0.5*sin(2*pi*0.01*t)+0.2*randn(size(t));
 temperature=36.8+0.15*sin(2*pi*0.008*t)+...
     0.05*randn(size(t));
+    
 %% 1. HEART RATE TIME SERIES
 figure('Name','Heart Rate');
 plot(t,heartRate,'LineWidth',1);
@@ -16,6 +17,7 @@ grid on;
 xlabel('Time (s)');
 ylabel('Heart rate (bpm)');
 title('Heart Rate Time Series');
+
 %% 2. HEART RATE AND SpO2
 figure('Name','HR and SpO2');
 yyaxis left;
