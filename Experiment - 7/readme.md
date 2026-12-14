@@ -49,3 +49,5 @@ Reference BP = 100 mmHg; Final BP = 100 mmHg.
 
 **Conclusion:** 
 The blood pressure regulation model was successfully simulated using MATLAB. The controller responded to the disturbance and restored the blood pressure to the reference value of 100 mmHg. Thus, the feedback control system maintained stable blood pressure regulation.
+
+
