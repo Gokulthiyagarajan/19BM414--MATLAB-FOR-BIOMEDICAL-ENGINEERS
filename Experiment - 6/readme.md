@@ -51,3 +51,5 @@ Heart rate = 72 bpm; Mean pressure = 55.97 mmHg.
 
 **Conclusion:**
 The heart dynamics simulation was successfully performed using MATLAB. The heart rate, time constant, and simulated pressure values were obtained and analysed. Thus, the heart activation and pressure response were successfully simulated.
+
+
