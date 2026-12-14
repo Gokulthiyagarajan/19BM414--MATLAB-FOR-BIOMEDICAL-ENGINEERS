@@ -2,11 +2,9 @@
 % Generates a synthetic CT-like image, saves and reloads it,
 % performs windowing, selects an ROI and calculates statistics.
 % This educational example does not use a real patient scan.
-
 clear;
 close all;
 clc;
-
 %% 1. GENERATE INPUT IMAGE
 fprintf('EXPERIMENT 4: DICOM IMAGE ANALYSIS\n');
 
