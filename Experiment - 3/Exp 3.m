@@ -6,7 +6,8 @@
 % 4. Perform seed-based region growing
 % 5. Display segmentation results
 % 6. Calculate segmented area
-%
+
+
 % This code does not require the Image Processing Toolbox.
 % The input image is simulated for educational purposes.
 
